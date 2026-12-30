@@ -214,7 +214,7 @@ document.addEventListener("DOMContentLoaded", function() {
    no card boxes, thin dividers between entries,
    bold navy titles, burnt-orange year headers.
 ========================================= */
-body { background: var(--brand-paper); }
+body { background: var(--brand-cream); }
 
 .pub-banner {
   position: relative;
@@ -440,11 +440,11 @@ browsable(tags$div(keyword_dropdown, tags$div(groups)))
 <h3 class="year-title">In Preparation</h3>
 <div class="pub-card">
 <div class="pub-card-title">The structure of affect and its relationship to interoception across the adult lifespan.</div>
-<div class="pub-card-meta">Feldman, M. J., Bonar, A. B., Escalante, Y., Gu, Y., Luo, J., Ma, R., Whitacre, K., Wulfekuhle, G., &amp; Lindquist, K. A.<br><em>Manuscript in preparation</em></div>
+<div class="pub-card-meta">Feldman, M. J., Bonar, A. S., Escalante, Y., Gu, Y., Luo, J., Ma, R., Whitacre, K., Wulfekuhle, G., &amp; Lindquist, K. A.<br><em>Manuscript in preparation</em></div>
 </div>
 <div class="pub-card">
 <div class="pub-card-title">Probing the influence of interoceptive traits and bodily states on the use of incidental affect during social judgment.</div>
-<div class="pub-card-meta">Feldman, M. J., Bonar, A. B., Berman, C. J., Celemen, D., &amp; Lindquist, K. A.<br><em>Manuscript in preparation</em></div>
+<div class="pub-card-meta">Feldman, M. J., Bonar, A. S., Berman, C. J., Celemen, D., &amp; Lindquist, K. A.<br><em>Manuscript in preparation</em></div>
 </div>
 <div class="pub-card">
 <div class="pub-card-title">Interoception predicts the neural representation of self and other in adolescence.</div>
