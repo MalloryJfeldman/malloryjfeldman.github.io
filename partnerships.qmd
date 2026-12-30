@@ -38,6 +38,8 @@ If you're working on something at this intersection and think there might be a f
 
 ```{=html}
 <style>
+body, .nav-footer { background: var(--brand-paper) !important; }
+
 .partner-banner {
   position: relative;
   overflow: hidden;

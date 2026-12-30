@@ -214,7 +214,7 @@ document.addEventListener("DOMContentLoaded", function() {
    no card boxes, thin dividers between entries,
    bold navy titles, burnt-orange year headers.
 ========================================= */
-body { background: var(--brand-cream); }
+body, .nav-footer { background: var(--brand-paper) !important; }
 
 .pub-banner {
   position: relative;
