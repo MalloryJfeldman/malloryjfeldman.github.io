@@ -428,7 +428,7 @@ browsable(tags$div(keyword_dropdown, tags$div(groups)))
 </div>
 <div class="pub-card">
 <div class="pub-card-title">Ups and downs of blood pressure-related social algesia: A daily sampling study.</div>
-<div class="pub-card-meta">Inagaki, T. K., Steele, C. M., DeCataldo, M. K., Dembling, S. J., Bonar, A. S., Feldman, M. J., MacCormack, K. A., &amp; Gianaros, P. J.<br><em>Under review at</em> <em>Journal of Physiological Anthropology</em></div>
+<div class="pub-card-meta">Inagaki, T. K., Steele, C. M., DeCataldo, M. K., Dembling, S. J., Bonar, A. S., Feldman, M. J., MacCormack, J. K., Lindquist, K. A., &amp; Gianaros, P. J.<br><em>Under review at</em> <em>Journal of Physiological Anthropology</em></div>
 </div>
 <div class="pub-card">
 <div class="pub-card-title">Longitudinal relations between adolescents’ friendships and neural sensitivity to social rewards.</div>
@@ -443,7 +443,7 @@ browsable(tags$div(keyword_dropdown, tags$div(groups)))
 <div class="pub-card-meta">Feldman, M. J., Bonar, A. S., Escalante, Y., Gu, Y., Luo, J., Ma, R., Whitacre, K., Wulfekuhle, G., &amp; Lindquist, K. A.<br><em>Manuscript in preparation</em></div>
 </div>
 <div class="pub-card">
-<div class="pub-card-title">Probing the influence of interoceptive traits and bodily states on the use of incidental affect during social judgment.</div>
+<div class="pub-card-title">Probing the influence of interoceptive traits and bodily states on the use of incidental affect during social judgement.</div>
 <div class="pub-card-meta">Feldman, M. J., Bonar, A. S., Berman, C. J., Celemen, D., &amp; Lindquist, K. A.<br><em>Manuscript in preparation</em></div>
 </div>
 <div class="pub-card">
